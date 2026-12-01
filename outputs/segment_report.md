@@ -50,7 +50,7 @@ Every customer is scored on Recency (days since last order), Frequency (orders i
 ## How to use it on a real file
 
 1. Put the client's orders file at `data/raw/orders_SAMPLE.csv` (same columns: order_id, order_date, customer_id, customer_name, customer_email, product_code, product_name, category, quantity, unit_price, total_amount, payment_method, city).
-2. Re-run `python3 src/rfm.py`, `python3 src/build_sqlite.py`, `python3 src/analyze.py`, `python3 src/build_workbook.py`, `python3 src/checks.py` — the report, the workbook and the checks rebuild themselves from the new rows.
+2. Re-run `python3 src/rfm.py`, `python3 src/build_sqlite.py`, `python3 src/analyze.py`, `python3 src/build_workbook.py`, `python3 src/recalc.py`, `python3 src/checks.py` — the report, the workbook and the checks rebuild themselves from the new rows.
 3. The segment map and the SQL in `sql/rfm_segments.sql` stay with the client: re-running the SQL on next quarter's orders re-segments every customer the same way.
 
 ## Limits — what this delivery does not do

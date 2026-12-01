@@ -67,7 +67,7 @@ intentionally NOT uploaded to GitHub.
   generator shuffles archetypes before assigning ids so the split is
   neutral (see `src/rfm.py`).
 - The product master has 41 products across 6 categories; the most
-  common payment is Cash on Delivery. Cities are Lahore, Karachi,
+  common payment is Bank Transfer (330 of 1,598 orders). Cities are Lahore, Karachi,
   Islamabad, Rawalpindi, Faisalabad, Multan.
 - `data/processed/rfm.db` is rebuildable from the pushed scripts
   and CSVs (`python3 src/build_sqlite.py`) and is intentionally NOT

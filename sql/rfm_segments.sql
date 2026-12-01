@@ -10,7 +10,8 @@
 -- before assigning ids, so the tie split is neutral (see src/rfm.py).
 --
 -- Run:  sqlite3 data/processed/rfm.db < sql/rfm_segments.sql
--- Each query is labelled; the last one is the segment summary.
+-- The single query below returns one row per customer with the
+-- recomputed R/F/M, quintile scores and segment.
 
 -- 1. Raw R/F/M per customer (the same numbers as dim_customer).
 WITH rfm_raw AS (
