@@ -224,6 +224,11 @@ def main():
             "B10": summary["repeat_buyers"],
             "B11": summary["champions"]["customers"],
             "B12": summary["champions"]["revenue_pkr"],
+            # B13–B15 are the three components of the money-at-stake total:
+            # they were previously verified only through their sum (B16).
+            "B13": seg_rev["At Risk"],
+            "B14": seg_rev["Hibernating"],
+            "B15": seg_rev["Lost"],
             "B16": summary["money_at_stake_pkr"],
             "B17": summary["median_monetary_pkr"],
             "B18": summary["median_recency_days"],

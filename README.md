@@ -42,8 +42,8 @@ money at stake on every line.
 | `src/build_sqlite.py` | Loads orders + scores + product master into SQLite |
 | `src/analyze.py` | Regenerates the report — every number recomputed, never typed |
 | `src/build_workbook.py` | Builds the workbook: 4 sheets, live formulas |
-| `src/recalc.py` | Recalculates the workbook's formulas with LibreOffice (headless) → `outputs/.recalc/` copy for the 27 recalc checks |
-| `src/checks.py` | Data-quality + reconciliation checks as code — 83 checks, all passing |
+| `src/recalc.py` | Recalculates the workbook's formulas with LibreOffice (headless) → `outputs/.recalc/` copy for the 30 recalc checks |
+| `src/checks.py` | Data-quality + reconciliation checks as code — 86 checks, all passing |
 | `requirements.txt` | Pinned: `openpyxl==3.1.2` (Python 3.12; the RFM itself is stdlib-only) |
 
 ## How it fits together
@@ -62,7 +62,7 @@ client's orders file ──▶ src/rfm.py ──▶ data/processed/rfm_scores.cs
                                 │              (live formulas; recalculated by
                                 │               src/recalc.py into outputs/.recalc/)
                                 ▼
-                        src/checks.py verifies all of it (83 checks)
+                        src/checks.py verifies all of it (86 checks)
 ```
 
 ## How the segmentation works
@@ -116,9 +116,9 @@ client's orders file ──▶ src/rfm.py ──▶ data/processed/rfm_scores.cs
 | Lost | 36 customers, PKR 223,180 (1.9%) |
 | Money at stake (At Risk + Hibernating + Lost) | PKR 3,120,990 (200 customers) |
 | SQL recompute vs Python | 500/500 customers identical |
-| Checks | 83 passing (`python3 src/checks.py`) |
+| Checks | 86 passing (`python3 src/checks.py`) |
 
-Verification: `python3 src/checks.py` (83 checks pass — file shape,
+Verification: `python3 src/checks.py` (86 checks pass — file shape,
 money reconciliation to the rupee, score ranges, the segment map
 re-derived for every customer, segment counts/revenue/orders summing
 to the totals, the SQL recompute agreeing with Python on all 500
@@ -165,8 +165,8 @@ the RFM itself is Python stdlib).
 6. `python3 src/recalc.py` — recalculates the workbook's formulas with
    LibreOffice (headless) into `outputs/.recalc/`; needs LibreOffice
    installed. Without this step the checks run 56 checks; with it,
-   all 83.
-7. `python3 src/checks.py` — 83 checks, all must pass.
+   all 86.
+7. `python3 src/checks.py` — 86 checks, all must pass.
 8. Open `outputs/rfm_segmentation_SAMPLE.xlsx` — that is the deliverable.
 9. To reuse it for a real client: put their file in place of the demo
    one and re-run steps 2–7 — the report, the workbook and the checks

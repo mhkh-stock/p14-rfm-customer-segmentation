@@ -6,8 +6,8 @@ shows blanks for the KPI cells. This step opens the built workbook
 in LibreOffice (headless), which calculates every formula, and saves
 the result as outputs/.recalc/rfm_segmentation_SAMPLE.xlsx.
 src/checks.py then reads the calculated values from that copy and
-compares them with the Python numbers — those are the 27 recalc
-checks that take the suite from 56 to 83.
+compares them with the Python numbers — those are the 30 recalc
+checks that take the suite from 56 to 86.
 
 The recalc copy is a local verification artefact, like rfm.db: it is
 NOT uploaded to GitHub. If LibreOffice is not installed, this script
@@ -41,7 +41,7 @@ def main():
               "Install LibreOffice and re-run `python3 src/recalc.py`, "
               "or open the workbook in Excel / Google Sheets instead.\n"
               "Without the recalc copy, `python3 src/checks.py` runs "
-              "56 checks; with it, all 83.")
+              "56 checks; with it, all 86.")
         sys.exit(1)
     RECALC_DIR.mkdir(parents=True, exist_ok=True)
     if RECALC.exists():

@@ -11,7 +11,7 @@ Customers, At Risk, Hibernating, Lost), with a per-segment action
 plan and the money at stake on every line. Delivered on this sample:
 1,598 orders and 500 customers segmented, PKR 3,120,990 of revenue
 identified as at stake across 200 At Risk / Hibernating / Lost
-customers, 83 data-quality checks passing, and the SQL that
+customers, 86 data-quality checks passing, and the SQL that
 re-segments the next quarter's orders the same way.
 
 ## Tiers
