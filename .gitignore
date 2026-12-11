@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+~$*.xlsx
+
+# Local databases — rebuilt by the scripts, never committed
+*.db
+*.sqlite
+*.sqlite3
+
+# LibreOffice recalc copy (src/recalc.py)
+outputs/.recalc/
