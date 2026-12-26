@@ -165,7 +165,7 @@ def main():
         "total_revenue_pkr": total_revenue,
         "avg_order_value_pkr": round(total_revenue / total_orders),
         "median_monetary_pkr": int(statistics.median(c["monetary"] for c in customers)),
-        "median_recency_days": int(statistics.median(c["recency_days"] for c in customers)),
+        "median_recency_days": statistics.median(c["recency_days"] for c in customers),
         "median_frequency": int(statistics.median(c["frequency"] for c in customers)),
         "one_time_buyers": sum(1 for c in customers if c["frequency"] == 1),
         "one_time_share_pct": round(100 * sum(1 for c in customers if c["frequency"] == 1) / len(customers), 1),

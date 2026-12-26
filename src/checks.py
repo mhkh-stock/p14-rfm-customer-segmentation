@@ -236,7 +236,7 @@ def main():
         for cell, want in expected.items():
             got = d2[cell].value
             check(f"recalc Dashboard {cell} = {want}",
-                  got is not None and round(float(got)) == want,
+                  got is not None and abs(float(got) - want) < 0.5,
                   f"got {got!r}")
         s2 = wb2["Segments"]
         for i, x in enumerate(summary["segments"], start=2):

@@ -265,7 +265,7 @@ def main():
         ("Potential Loyalists", "R ≥ 4 and F = 2, or R = 4 and F = 1, or R = 3 and F = 1–2"),
         ("New Customers", "R = 5 and F = 1 — first order, very recent"),
         ("At Risk", "R = 1–2 and F ≥ 3 — used to buy often, gone quiet"),
-        ("Hibernating", "R = 1–2 and F = 2 — bought twice, long ago"),
+        ("Hibernating", "R = 1–2 and F = 2 — bought once in this sample, long ago"),
         ("Lost", "R = 1–2 and F = 1 — one order, long ago"),
     ]
     for i, (seg_name, rule) in enumerate(rules, start=14):
